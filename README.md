@@ -1,1 +1,1 @@
-Welcome to my guestbook - Khoi
+Hi, everyone. Welcome to my guestbook! - khoi
